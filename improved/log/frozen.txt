@@ -1,0 +1,50 @@
+FROZEN BEFORE ANY RUN OF OUR CODE. Never changed afterwards. Later notes go in log/run_notes.txt.
+
+Study: Benitez-Rueda and Parrado, 2024, "Mirror, Mirror on the Wall: Which Jobs Will AI Replace After All?"
+
+MAIN NUMBER
+The average of the exposure index (GENOE) over 759 US occupations: 0.28 in one year, 0.38 in five, 0.44 in ten
+(abstract, Figure 1), printed as 0.279, 0.379 and 0.440 in Table A.1 (printed page 29).
+
+MATCH RULE (word for word from the plan)
+"Match rule, fixed now: the three averages round to the printed digits, and the 759 scores equal the published file at
+three decimals. Test that it can fail: no weights, and another version of the prompt (`_blind`, `_ethic`)."
+How the script applies it:
+ - averages: our mean rounded to three decimals equals the printed 0.279, 0.379, 0.440, and rounded to two equals 0.28, 0.38, 0.44.
+ - scores: for each occupation and horizon, our score and the published one round to the same three decimals.
+   The largest absolute difference and the count of pairs that differ are printed too.
+Stops from the plan: the count of occupations is not 759; more than five occupations differ from the published file after
+one search for the cause.
+
+TESTS THAT MUST FAIL (the full rule: averages and scores)
+ 1. No weights: every O*NET occupation inside a six-digit code counts the same.
+ 2. The answers to the prompt without the occupation's name (`_blind`, five years only: the only horizon in the package).
+ 3. The answers to the prompt with ethical and social factors (`_ethic`, one, five and ten years).
+
+CHOICES THE CODE LEAVES OPEN, SETTLED NOW
+ a. The published scores (GENOE_SOC18.xlsx) are read only by the comparison, never by the calculation.
+ b. The weight is importance times relevance as it stands in the answer files, because the authors' loop reads it there.
+    We also build it from the O*NET Task Ratings. The authors' code sorts tasks by occupation name with a sort that does
+    not fix the order of ties, so "the last task" is not fully set by the code. We take the highest task number (the order
+    after their reshape) and count where the two differ.
+ c. Text answers: "Error" becomes missing; any answer with a capital Y becomes 1, then any with a capital N becomes 0;
+    then what does not match their number pattern becomes missing; then values outside 0 to 1 become missing. The command
+    is skipped for a column with numbers only, as `capture` does in Stata.
+ d. A row counts in the weighted mean of an answer column only where that answer is present, so weights differ by column.
+    A row with a missing or zero weight is left out.
+ e. The score is the plain mean of the answer columns that are present. It is kept in double precision (Stata's egen keeps
+    single precision: differences of about 1e-8).
+ f. Quartiles by Stata's rule: with n*p/100 whole, the mean of that value and the next; if not, the next value up.
+ g. Table A.1: by SOC 2018 (its note) and by SOC 2010 (its code). For SOC 2010, each 2018 score goes to every 2010 code of
+    the crosswalk, then the plain mean by 2010 code. The other indexes merged there by the authors are not in the package;
+    they can only add rows without a score.
+
+ALREADY SEEN OF THE RESULT BEFORE THIS FILE
+ - The printed numbers (abstract, Figure 1, Table A.1).
+ - The note of the census scoring: an earlier recalculation in Python from the same answer files gave 0.2785, 0.3795 and
+   0.4396, with a largest difference of 3.0e-8 from the published scores. We did not open that script.
+ - The headers and the first row of the three answer files and of the Task Ratings.
+ - No number of our own.
+
+Clock:
+Thu Dec 24 23:38:59 PST 2026

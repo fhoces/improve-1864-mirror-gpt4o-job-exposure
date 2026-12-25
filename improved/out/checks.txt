@@ -1,0 +1,98 @@
+INPUTS
+PASS  file AI_gpt4o_jobs_d_1_v_knwl.xlsx: ours same checksum, target checksum in inputs/SOURCES.tsv
+PASS  file AI_gpt4o_jobs_d_5_v_knwl.xlsx: ours same checksum, target checksum in inputs/SOURCES.tsv
+PASS  file AI_gpt4o_jobs_d_10_v_knwl.xlsx: ours same checksum, target checksum in inputs/SOURCES.tsv
+PASS  file AI_gpt4o_jobs_d_5_v_blind.xlsx: ours same checksum, target checksum in inputs/SOURCES.tsv
+PASS  file AI_gpt4o_jobs_d_1_v_ethic.xlsx: ours same checksum, target checksum in inputs/SOURCES.tsv
+PASS  file AI_gpt4o_jobs_d_5_v_ethic.xlsx: ours same checksum, target checksum in inputs/SOURCES.tsv
+PASS  file AI_gpt4o_jobs_d_10_v_ethic.xlsx: ours same checksum, target checksum in inputs/SOURCES.tsv
+PASS  file Task Ratings.xlsx: ours same checksum, target checksum in inputs/SOURCES.tsv
+PASS  file soc_2010_to_2018_crosswalk.xlsx: ours same checksum, target checksum in inputs/SOURCES.tsv
+PASS  file GENOE_SOC18.xlsx: ours same checksum, target checksum in inputs/SOURCES.tsv
+
+MATCH RULE (log/frozen.txt)
+PASS  occupations, 1 year: ours 759, target 759
+PASS  average, 1 year, Table A.1: ours 0.2785476, target 0.279
+PASS  average, 1 year, abstract: ours 0.2785476, target 0.28
+PASS  scores equal to the published file at three decimals, 1 year: ours 759 of 759 (largest difference 5.6e-17), target 759 of 759
+PASS  occupations, 5 year: ours 759, target 759
+PASS  average, 5 year, Table A.1: ours 0.3794612, target 0.379
+PASS  average, 5 year, abstract: ours 0.3794612, target 0.38
+PASS  scores equal to the published file at three decimals, 5 year: ours 759 of 759 (largest difference 5.6e-17), target 759 of 759
+PASS  occupations, 10 year: ours 759, target 759
+PASS  average, 10 year, Table A.1: ours 0.4395607, target 0.440
+PASS  average, 10 year, abstract: ours 0.4395607, target 0.44
+PASS  scores equal to the published file at three decimals, 10 year: ours 759 of 759 (largest difference 5.6e-17), target 759 of 759
+
+TABLE A.1, THE OTHER STATISTICS
+PASS  mean, 1 year, by SOC 2018: ours 0.278548, target 0.279  (reported, not in the match rule)
+PASS  mean, 5 year, by SOC 2018: ours 0.379461, target 0.379  (reported, not in the match rule)
+PASS  mean, 10 year, by SOC 2018: ours 0.439561, target 0.440  (reported, not in the match rule)
+PASS  p25, 1 year, by SOC 2018: ours 0.162626, target 0.163  (reported, not in the match rule)
+PASS  p25, 5 year, by SOC 2018: ours 0.241414, target 0.241  (reported, not in the match rule)
+PASS  p25, 10 year, by SOC 2018: ours 0.296667, target 0.297  (reported, not in the match rule)
+PASS  p50, 1 year, by SOC 2018: ours 0.230101, target 0.230  (reported, not in the match rule)
+FAIL  p50, 5 year, by SOC 2018: ours 0.313050, target 0.314  (reported, not in the match rule)
+PASS  p50, 10 year, by SOC 2018: ours 0.375100, target 0.375  (reported, not in the match rule)
+PASS  p75, 1 year, by SOC 2018: ours 0.338384, target 0.338  (reported, not in the match rule)
+FAIL  p75, 5 year, by SOC 2018: ours 0.466900, target 0.466  (reported, not in the match rule)
+PASS  p75, 10 year, by SOC 2018: ours 0.591500, target 0.591  (reported, not in the match rule)
+PASS  min, 1 year, by SOC 2018: ours 0.043459, target 0.043  (reported, not in the match rule)
+PASS  min, 5 year, by SOC 2018: ours 0.094737, target 0.095  (reported, not in the match rule)
+PASS  min, 10 year, by SOC 2018: ours 0.111979, target 0.112  (reported, not in the match rule)
+PASS  max, 1 year, by SOC 2018: ours 0.918687, target 0.919  (reported, not in the match rule)
+PASS  max, 5 year, by SOC 2018: ours 0.932000, target 0.932  (reported, not in the match rule)
+PASS  max, 10 year, by SOC 2018: ours 0.945876, target 0.946  (reported, not in the match rule)
+      by SOC 2018 (759 codes): 16 of 18 printed numbers agree
+      by SOC 2010 (761 codes, 0 scores without a 2010 code): 7 of 18 printed numbers agree
+      the authors' published scores, 1 year: all six printed numbers agree
+      the authors' published scores, 5 year: not equal to print: p50 0.313050 against 0.314; p75 0.466900 against 0.466
+      the authors' published scores, 10 year: all six printed numbers agree
+
+THE WEIGHT
+PASS  1 year: importance and relevance in the answer file are those of the task it names, in the O*NET ratings: ours 873, target 873  (reported, not in the match rule)
+PASS  1 year: number of tasks: ours 873, target 873  (reported, not in the match rule)
+      1 year: the task named in the answer file is the one with the highest number in 56 of 873 O*NET occupations (47 expected if the last task were drawn at random)
+FAIL  1 year: scores with the weight of the task with the highest number, equal to the published file: ours 705 of 759 (largest difference 3.1e-02), target 759 of 759  (reported, not in the match rule)
+PASS  5 year: importance and relevance in the answer file are those of the task it names, in the O*NET ratings: ours 873, target 873  (reported, not in the match rule)
+PASS  5 year: number of tasks: ours 873, target 873  (reported, not in the match rule)
+      5 year: the task named in the answer file is the one with the highest number in 56 of 873 O*NET occupations (47 expected if the last task were drawn at random)
+FAIL  5 year: scores with the weight of the task with the highest number, equal to the published file: ours 703 of 759 (largest difference 1.1e-01), target 759 of 759  (reported, not in the match rule)
+PASS  10 year: importance and relevance in the answer file are those of the task it names, in the O*NET ratings: ours 873, target 873  (reported, not in the match rule)
+PASS  10 year: number of tasks: ours 873, target 873  (reported, not in the match rule)
+      10 year: the task named in the answer file is the one with the highest number in 56 of 873 O*NET occupations (47 expected if the last task were drawn at random)
+FAIL  10 year: scores with the weight of the task with the highest number, equal to the published file: ours 706 of 759 (largest difference 6.2e-02), target 759 of 759  (reported, not in the match rule)
+      873 O*NET occupations; 63 of the 759 codes hold more than one, so the weight can matter only there
+      1 year: average 0.278548 with the authors' weight, 0.278675 with equal weights, 0.278683 with the weight of the task with the highest number
+      5 year: average 0.379461 with the authors' weight, 0.379636 with equal weights, 0.379422 with the weight of the task with the highest number
+      10 year: average 0.439561 with the authors' weight, 0.439808 with equal weights, 0.439616 with the weight of the task with the highest number
+
+TESTS THAT MUST FAIL (each one must break the match rule)
+FAILS AS IT MUST  no weights, 1 year: average 0.278675 against 0.279, 55 scores differ from the published file
+FAILS AS IT MUST  no weights, 5 year: average 0.379636 against 0.379, 58 scores differ from the published file
+FAILS AS IT MUST  no weights, 10 year: average 0.439808 against 0.440, 54 scores differ from the published file
+FAILS AS IT MUST  prompt without the occupation's name, 5 year: average 0.388894 against 0.379, 749 scores differ from the published file
+FAILS AS IT MUST  prompt with ethical and social factors, 1 year: average 0.245505 against 0.279, 750 scores differ from the published file
+FAILS AS IT MUST  prompt with ethical and social factors, 5 year: average 0.367184 against 0.379, 742 scores differ from the published file
+FAILS AS IT MUST  prompt with ethical and social factors, 10 year: average 0.432768 against 0.440, 746 scores differ from the published file
+
+ANSWERS (cells by the rule that acted): see out/answers_cleaned.tsv
+      1 year, N to 0: 19
+      1 year, Y to 1: 2
+      1 year, blank: 22
+      1 year, not a number: 1732
+      1 year, number: 85521
+      1 year, outside 0 to 1: 4
+      5 year, N to 0: 17
+      5 year, Y to 1: 2
+      5 year, blank: 31
+      5 year, not a number: 778
+      5 year, number: 86469
+      5 year, outside 0 to 1: 3
+      10 year, N to 0: 8
+      10 year, blank: 10
+      10 year, not a number: 684
+      10 year, number: 86592
+      10 year, outside 0 to 1: 6
+
+ALL CHECKS OF THE MATCH RULE PASSED

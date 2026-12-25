@@ -1,0 +1,14 @@
+Thu Dec 24 23:42:56 PST 2026
+clean copy: exit code 0
+  same: answers_cleaned.tsv
+  same: checks.txt
+  same: genoe_by_occupation.tsv
+  same: table_a1.tsv
+  same: weights.tsv
+Missing in the inputs folder: AI_gpt4o_jobs_d_5_v_knwl.xlsx
+one input missing: exit code 1
+planted, weight without relevance: exit code 1; BROKEN: scores equal to the published file at three decimals, 1 year; average, 5 year, Table A.1; scores equal to the published file at three decimals, 5 year; scores equal to the published file at three decimals, 10 year
+planted, Y read as 0: exit code 1; BROKEN: scores equal to the published file at three decimals, 1 year; scores equal to the published file at three decimals, 5 year
+planted, values above 1 kept: exit code 1; BROKEN: average, 1 year, Table A.1; scores equal to the published file at three decimals, 1 year; average, 5 year, Table A.1; average, 5 year, abstract; scores equal to the published file at three decimals, 5 year; average, 10 year, Table A.1; average, 10 year, abstract; scores equal to the published file at three decimals, 10 year
+planted, weight counted also where the answer is missing: exit code 1; BROKEN: average, 1 year, Table A.1; scores equal to the published file at three decimals, 1 year; scores equal to the published file at three decimals, 5 year; average, 10 year, Table A.1; scores equal to the published file at three decimals, 10 year
+planted, codes cut to six characters: exit code 1; BROKEN: occupations, 1 year; average, 1 year, Table A.1; average, 1 year, abstract; scores equal to the published file at three decimals, 1 year; occupations, 5 year; average, 5 year, Table A.1; average, 5 year, abstract; scores equal to the published file at three decimals, 5 year; occupations, 10 year; average, 10 year, Table A.1; average, 10 year, abstract; scores equal to the published file at three decimals, 10 year

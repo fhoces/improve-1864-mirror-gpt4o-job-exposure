@@ -1,0 +1,9 @@
+__pycache__/
+*.pdf
+*.zip
+*.xlsx
+*.do
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+# made by the script; it repeats the authors' published file
+improved/out/genoe_by_occupation.tsv

@@ -1,0 +1,8 @@
+statistic	1	5	10	place
+mean	0.279	0.379	0.440	Table A.1, printed page 29
+p25	0.163	0.241	0.297	Table A.1, printed page 29
+p50	0.230	0.314	0.375	Table A.1, printed page 29
+p75	0.338	0.466	0.591	Table A.1, printed page 29
+min	0.043	0.095	0.112	Table A.1, printed page 29
+max	0.919	0.932	0.946	Table A.1, printed page 29
+mean, two decimals	0.28	0.38	0.44	Abstract; text above Figure 1, printed page 6

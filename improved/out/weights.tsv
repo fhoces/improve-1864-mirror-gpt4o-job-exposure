@@ -1,0 +1,4 @@
+horizon	average_authors_weight	average_equal_weights	average_weight_of_highest_task_number	codes_with_several_onet_occupations	largest_change_of_a_score
+1	0.278548	0.278675	0.278683	63	0.0495
+5	0.379461	0.379636	0.379422	63	0.0797
+10	0.439561	0.439808	0.439616	63	0.1026

@@ -1,0 +1,26 @@
+Thu Dec 24 23:39:55 PST 2026
+First run of code/run_all.py (scores in double precision):
+MATCH RULE (log/frozen.txt)
+PASS  occupations, 1 year: ours 759, target 759
+PASS  average, 1 year, Table A.1: ours 0.2785476, target 0.279
+PASS  average, 1 year, abstract: ours 0.2785476, target 0.28
+FAIL  scores equal to the published file at three decimals, 1 year: ours 747 of 759 (largest difference 3.0e-08), target 759 of 759
+PASS  occupations, 5 year: ours 759, target 759
+PASS  average, 5 year, Table A.1: ours 0.3794612, target 0.379
+PASS  average, 5 year, abstract: ours 0.3794612, target 0.38
+FAIL  scores equal to the published file at three decimals, 5 year: ours 716 of 759 (largest difference 3.0e-08), target 759 of 759
+PASS  occupations, 10 year: ours 759, target 759
+PASS  average, 10 year, Table A.1: ours 0.4395607, target 0.440
+PASS  average, 10 year, abstract: ours 0.4395607, target 0.44
+FAIL  scores equal to the published file at three decimals, 10 year: ours 715 of 759 (largest difference 3.0e-08), target 759 of 759
+
+TABLE A.1, THE OTHER STATISTICS
+
+The three failed lines come from pairs that sit on a rounding tie (for example 0.3015 against 0.301499992609024). The published
+scores are single-precision numbers. Stata's egen stores in single precision unless told otherwise, and choice (e) of the frozen
+file kept double precision. One change to the code, after this first run and with the match rule unchanged: the score is stored
+in single precision, as egen does. No average moves by more than 1e-7 (no score moves by more than 3e-8). Two edits without effect on any number: the end mark
+of the number pattern, and the wording of the section on the weight.
+Choice (b): the task in the answer file is the one with the highest number in only 56 of 873 occupations, so the weight is
+read from the answer files, as the authors' loop does.
+Thu Dec 24 23:41:04 PST 2026

@@ -1,0 +1,16 @@
+file	from	sha256
+AI_gpt4o_jobs_d_1_v_knwl.xlsx	https://doi.org/10.6084/m9.figshare.28347089.v1 (Replication Package.zip, folder build/temp/AI_indexes_exposure)	20b54a2c326d769240a0ad8ed0000f33cf392c894743d9b012a76c8b66e9761f
+AI_gpt4o_jobs_d_5_v_knwl.xlsx	https://doi.org/10.6084/m9.figshare.28347089.v1 (Replication Package.zip, folder build/temp/AI_indexes_exposure)	de40d753f98a44fd85f5138311cfe23ab934dd45532688d7694c1feda144bd69
+AI_gpt4o_jobs_d_10_v_knwl.xlsx	https://doi.org/10.6084/m9.figshare.28347089.v1 (Replication Package.zip, folder build/temp/AI_indexes_exposure)	f0cc9681d2f16b169e1cb2f0832180b0691454865705bbacf5ace753abb48387
+AI_gpt4o_jobs_d_5_v_blind.xlsx	https://doi.org/10.6084/m9.figshare.28347089.v1 (Replication Package.zip, folder build/temp/AI_indexes_exposure)	129a951e18b8e9d80a72133e1ef7d7fc5dbc63d26e65210f958d27b46871d9d9
+AI_gpt4o_jobs_d_1_v_ethic.xlsx	https://doi.org/10.6084/m9.figshare.28347089.v1 (Replication Package.zip, folder build/temp/AI_indexes_exposure)	728be041fc4b8d14946c4656007bee0d6721c7f6feb17b91d679cc2b1a9723f4
+AI_gpt4o_jobs_d_5_v_ethic.xlsx	https://doi.org/10.6084/m9.figshare.28347089.v1 (Replication Package.zip, folder build/temp/AI_indexes_exposure)	4869691ab526db191b937fa5ea84142f55d38f0749cd7da9b5c4d997941c3b24
+AI_gpt4o_jobs_d_10_v_ethic.xlsx	https://doi.org/10.6084/m9.figshare.28347089.v1 (Replication Package.zip, folder build/temp/AI_indexes_exposure)	75d2fa58708a720c6ac39bd5a92e9eb004280620c068dd5caca1c671be5171f3
+Task Ratings.xlsx	https://doi.org/10.6084/m9.figshare.28347089.v1 (Replication Package.zip, folder build/input/ONET/raw_onet)	e4a5c89c7f01ea7b219b30af0651055cdaf4fccba2d983567867b7f10fb395bf
+soc_2010_to_2018_crosswalk.xlsx	https://doi.org/10.6084/m9.figshare.28347089.v1 (Replication Package.zip, folder build/input/soc18_to_soc10)	f3a847561562d3e5a30eb848f2902a5f7b02e9c48b3d7f2cc8879899fbc242a7
+GENOE_SOC18.xlsx	https://raw.githubusercontent.com/miguelbenitezrueda/GENOE/main/GENOE_SOC18.xlsx (the authors' published scores: a target, never an input)	3d4a43ab60e2e92ee61f938436d1212e167e354df565e02650e5fc93e6f6f1c5
+0_onet_clean_tasks.do	https://doi.org/10.6084/m9.figshare.28347089.v1 (Replication Package.zip, folder build/code) (read for the translation, not run)	4a94cf1b3093f5861a5fa77f20d7f46f18e8c2b3a1ca08dcc098a471902e1297
+1_build exposure Indexes.do	https://doi.org/10.6084/m9.figshare.28347089.v1 (Replication Package.zip, folder build/code) (read for the translation, not run)	f0b3112a16996a06a022bae16a4ff664f777443539352a57bbeb55038c9d881a
+1_descriptive_indexes_main.do	https://doi.org/10.6084/m9.figshare.28347089.v1 (Replication Package.zip, folder analysis/code) (read for the translation, not run)	acc4caec10037ad95b148df69bdf5360d07bf55b29faae480566d6f452a68ce3
+Replication Package.zip	https://doi.org/10.6084/m9.figshare.28347089.v1 (the archive itself, 278,109,775 bytes)	fa69a9b654ef2e9f34a3b6639707e7b43ca0fccf30da29753b0b454180902119
+the paper (PDF, for the printed numbers only)	https://doi.org/10.18235/0013125	8847920fa160282c8ba5b5f456f35b24669a7e19dd8a655e2a801b265efb5fda
