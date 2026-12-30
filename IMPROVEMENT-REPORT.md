@@ -90,3 +90,7 @@ The clean copy, the missing file and the planted errors: `bash test/clean_and_pl
 - `log/frozen.txt`: what was fixed before the first run. `log/run_notes.txt`: the first run and the change after it. `log/clean_copy_and_planted.txt`: the record of those runs.
 - `out/checks.txt`: every check with its pair of numbers. `out/table_a1.tsv`: Table A.1 by both code lists. `out/weights.tsv`: the averages under three weights. `out/answers_cleaned.tsv`: the count of answers by rule. `out/choices.tsv`: the choices.
 - The program also writes `out/genoe_by_occupation.tsv`, the score of each occupation. It repeats the authors' published file, so it is not in the repository.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 6 of 6, does not change.
