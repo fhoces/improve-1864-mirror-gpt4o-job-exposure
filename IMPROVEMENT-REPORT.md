@@ -5,8 +5,8 @@
 | Study | Mirror, Mirror on the Wall: Which Jobs Will AI Replace After All? A New Index of Occupational Exposure |
 | Authors | Miguel Benítez-Rueda and Eric Parrado, 2024 |
 | Version used | IDB Working Paper IDB-WP-1624, August 2024, https://doi.org/10.18235/0013125, with the replication package https://doi.org/10.6084/m9.figshare.28347089.v1 |
-| Census score before | 4 of 7: code and data are public, and the code needs Stata, a licensed program |
-| Census score after | 7 of 7: the main result runs again with free software from raw data, the answers of GPT-4o as the authors saved them; marks "our translation; the authors' stored GPT-4o answers" |
+| Census score before | 3 of 6: code and data are public, and the code needs Stata, a licensed program |
+| Census score after | 6 of 6: the main result runs again with free software from raw data, the answers of GPT-4o as the authors saved them; marks "our translation; the authors' stored GPT-4o answers" |
 | Date | 24 December 2026 |
 | Done by | Claude Opus 5.6 (claude-opus-5-6), under the census project's improvement protocol |
 | Cost | 2.99 dollars at API list prices: 1.66 for the searches, the code and its checks and 1.33 for the second check and this repository |
@@ -15,7 +15,7 @@
 
 The authors published their code and the stored answers of GPT-4o, but the code that turns the answers into the index runs only with a Stata licence. This improvement translates that part to Python and runs it on the authors' files, with no new call to a model. The average exposure over 759 occupations comes out as 0.2785, 0.3795 and 0.4396 for one, five and ten years (0.28, 0.38 and 0.44 in the paper), and all 2,277 scores equal the ones the authors published.
 
-The score after the improvement was first set at 6 of 7, on 24 December 2026. It became 7 on 25 December 2026, when the census project settled that the answers of a model, as the authors saved them, count as raw data. The code and the numbers did not change.
+The score after the improvement was first set at 5 of 6, on 24 December 2026. It became 7 on 25 December 2026, when the census project settled that the answers of a model, as the authors saved them, count as raw data. The code and the numbers did not change.
 
 ## 2. What the authors published
 
